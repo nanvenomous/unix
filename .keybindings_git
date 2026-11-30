@@ -9,13 +9,13 @@
 	pho = push origin
 	pl = pull
 	l = log --graph --pretty=format:'%C(cyan)%h%Creset -%C(yellow)%d%Creset %s %Cgreen(%cr) %C(magenta)<%an>%Creset' --abbrev-commit --date=relative
+	lv = !git --no-pager log --decorate | nvim -
 	cp = cherry-pick
 	i = init
 	rst = reset
 	ph = push
 	t = ls-tree -r HEAD --name-only
 	sh = stash
-	lv = !git --no-pager log | nvim -
 	bv = !git branch | nvim -
 	nvim-diff = !nvim -c ":DiffviewOpen" -
 	lazy = !lazygit
