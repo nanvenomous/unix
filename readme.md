@@ -57,3 +57,13 @@ map gk scrollPageUp
 
 map u restoreTab
 ```
+
+- [teather](https://aur.archlinux.org/packages/tether-git)
+```bash
+sudo systemctl enable --now avahi-daemon
+systemctl --user enable --now tetherd.service
+tether --networks
+tether --trust-network "<network-id>"
+sudo systemctl enable --now tether-btclass@hci0
+tether --bt-setup
+```
