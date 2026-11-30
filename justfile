@@ -177,3 +177,19 @@ brightness num="10":
   let pct = {{num}} * 10
   ^brightnessctl s $"($pct)%"
 
+# prune disk space on the system
+clean:
+  #!/usr/bin/env bash
+  docker image prune --filter "until=168h"
+  # docker image prune -a --filter "until=168h"
+  # sudo pacman -S pacman-contrib
+  # paccache -dk2
+  sudo paccache -rk2
+
+stopwatch:
+  #!/usr/bin/env nu
+  let start = date now
+  loop {
+      print -n $"\r(((date now) - $start) | format duration sec)     "
+      sleep 100ms
+  }
