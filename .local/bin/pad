@@ -1,0 +1,6 @@
+#!/usr/bin/env nu
+
+^$env.BROWSER --app='https://pad.unhosted.us'
+
+
+
